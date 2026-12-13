@@ -1,12 +1,1 @@
-import type { NextConfig } from "next";
-
-const nextConfig: NextConfig = {
-  allowedDevOrigins: ["127.0.0.1"],
-  transpilePackages: ["@ppt-digital-human/contracts"],
-  experimental: {
-    cpus: 2,
-    webpackMemoryOptimizations: true,
-  },
-};
-
-export default nextConfig;
+aW1wb3J0IHR5cGUgeyBOZXh0Q29uZmlnIH0gZnJvbSAibmV4dCI7CmltcG9ydCB7IGRpcm5hbWUsIGpvaW4gfSBmcm9tICJub2RlOnBhdGgiOwppbXBvcnQgeyBmaWxlVVJMVG9QYXRoIH0gZnJvbSAibm9kZTp1cmwiOwoKY29uc3QgZnJvbnRlbmRSb290ID0gZGlybmFtZShmaWxlVVJMVG9QYXRoKGltcG9ydC5tZXRhLnVybCkpOwoKY29uc3QgbmV4dENvbmZpZzogTmV4dENvbmZpZyA9IHsKICBhbGxvd2VkRGV2T3JpZ2luczogWyIxMjcuMC4wLjEiXSwKICBvdXRwdXQ6ICJzdGFuZGFsb25lIiwKICBvdXRwdXRGaWxlVHJhY2luZ1Jvb3Q6IGpvaW4oZnJvbnRlbmRSb290LCAiLi4iKSwKICB0cmFuc3BpbGVQYWNrYWdlczogWyJAcHB0LWRpZ2l0YWwtaHVtYW4vY29udHJhY3RzIl0sCiAgZXhwZXJpbWVudGFsOiB7CiAgICBjcHVzOiAyLAogICAgd2VicGFja01lbW9yeU9wdGltaXphdGlvbnM6IHRydWUsCiAgfSwKfTsKCmV4cG9ydCBkZWZhdWx0IG5leHRDb25maWc7Cg==

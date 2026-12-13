@@ -1,13 +1,1 @@
-@echo off
-setlocal
-chcp 65001 >nul
-
-"%SystemRoot%\System32\WindowsPowerShell\v1.0\powershell.exe" -NoProfile -ExecutionPolicy Bypass -File "%~dp0open-site.ps1"
-
-if errorlevel 1 (
-  echo.
-  echo Failed to open the site.
-  pause
-)
-
-endlocal
+QGVjaG8gb2ZmCnNldGxvY2FsCmNoY3AgNjUwMDEgPm51bAoKIiVTeXN0ZW1Sb290JVxTeXN0ZW0zMlxXaW5kb3dzUG93ZXJTaGVsbFx2MS4wXHBvd2Vyc2hlbGwuZXhlIiAtTm9Qcm9maWxlIC1FeGVjdXRpb25Qb2xpY3kgQnlwYXNzIC1GaWxlICIlfmRwMC4uXHNjcmlwdHNcd2luZG93c1xzdGFydC1hbGwucHMxIgoKaWYgZXJyb3JsZXZlbCAxICgKICBlY2hvLgogIGVjaG8gRmFpbGVkIHRvIG9wZW4gdGhlIHNpdGUuCiAgcGF1c2UKKQoKZW5kbG9jYWwK

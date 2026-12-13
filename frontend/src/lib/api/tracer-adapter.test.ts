@@ -1,10 +1,1 @@
-import { describe, expect, it } from "vitest";
-import { getEnabledTracerApiAdapter, tracerApiAdapter } from "./tracer-adapter";
-
-describe("stage T adapter flag", () => {
-  it("keeps Mock as the default and requires an explicit stage-t flag", () => {
-    expect(getEnabledTracerApiAdapter(undefined)).toBeNull();
-    expect(getEnabledTracerApiAdapter("mock")).toBeNull();
-    expect(getEnabledTracerApiAdapter("stage-t")).toBe(tracerApiAdapter);
-  });
-});
+aW1wb3J0IHsgZGVzY3JpYmUsIGV4cGVjdCwgaXQgfSBmcm9tICJ2aXRlc3QiOwppbXBvcnQgeyBnZXRFbmFibGVkVHJhY2VyQXBpQWRhcHRlciwgdHJhY2VyQXBpQWRhcHRlciB9IGZyb20gIi4vdHJhY2VyLWFkYXB0ZXIiOwoKZGVzY3JpYmUoInN0YWdlIFQgYWRhcHRlciBmbGFnIiwgKCkgPT4gewogIGl0KCJrZWVwcyBNb2NrIGFzIHRoZSBkZWZhdWx0IGFuZCByZXF1aXJlcyBhbiBleHBsaWNpdCBzdGFnZS10IGZsYWciLCAoKSA9PiB7CiAgICBleHBlY3QoZ2V0RW5hYmxlZFRyYWNlckFwaUFkYXB0ZXIodW5kZWZpbmVkKSkudG9CZU51bGwoKTsKICAgIGV4cGVjdChnZXRFbmFibGVkVHJhY2VyQXBpQWRhcHRlcigibW9jayIpKS50b0JlTnVsbCgpOwogICAgZXhwZWN0KGdldEVuYWJsZWRUcmFjZXJBcGlBZGFwdGVyKCJzdGFnZS10IikpLnRvQmUodHJhY2VyQXBpQWRhcHRlcik7CiAgICBleHBlY3QoZ2V0RW5hYmxlZFRyYWNlckFwaUFkYXB0ZXIoInByb2R1Y3Rpb24iKSkudG9CZSh0cmFjZXJBcGlBZGFwdGVyKTsKICB9KTsKCiAgaXQoInJlamVjdHMgYW4gdW5rbm93biBtb2RlIGJlZm9yZSBhIHJlcXVlc3QgY2FuIGVudGVyIHRoZSB3b3JrZmxvdyIsICgpID0+IHsKICAgIGV4cGVjdCgoKSA9PiBnZXRFbmFibGVkVHJhY2VyQXBpQWRhcHRlcigidW5leHBlY3RlZCIpKS50b1Rocm93KCJBUEkg5qih5byP6YWN572u5peg5pWIIik7CiAgfSk7Cn0pOwo=
